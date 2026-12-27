@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="GhibliVerse — Search and browse Studio Ghibli films">
+</p>
+
 # 🎬 GhibliVerse
 
 A simple, elegant React app that fetches Studio Ghibli movies from the
@@ -73,3 +77,5 @@ This project celebrates them with a minimal and elegant UI.
 ## 📜 License
 
 MIT License © 2025
+
+<p align="center">Made with 💙 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
