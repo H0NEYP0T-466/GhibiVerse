@@ -1,20 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">GhibliVerse</title><desc id="desc">An original cinematic illustration of a quiet mountain valley at sunset, seen through a sweeping filmstrip frame. No movie character, film still or official imagery is used.</desc>
-<defs>
-<linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c1d9e2"/><stop offset=".58" stop-color="#f8d9a6"/><stop offset="1" stop-color="#ebba91"/></linearGradient>
-<linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5d9a84"/><stop offset="1" stop-color="#234d4c"/></linearGradient>
-<linearGradient id="strip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#314b58"/><stop offset="1" stop-color="#172f36"/></linearGradient>
-<clipPath id="rounded"><rect width="1200" height="360" rx="21"/></clipPath>
-</defs><g clip-path="url(#rounded)">
-<rect width="1200" height="360" fill="url(#sunset)"/><circle cx="923" cy="104" r="69" fill="#fff0b7"/><circle cx="923" cy="104" r="88" fill="#fff0b7" opacity=".14"/>
-<g fill="#fff2d8" opacity=".78"><path d="M-20 70Q36 45 84 60Q124 22 168 55Q219 47 248 76H-20Z"/><path d="M787 33Q832 14 858 31Q906 4 952 36Q981 25 1007 46H787Z"/><path d="M1033 74Q1070 44 1108 62Q1150 42 1218 80Z"/></g>
-<path d="M0 225L120 148 219 193 344 120 440 207 556 148 674 233 784 130 851 179 951 118 1100 210 1200 163V360H0Z" fill="#8eafb5"/>
-<path d="M0 270Q112 156 255 236T486 227Q655 161 743 247Q902 177 1041 231T1200 208V360H0Z" fill="#79a797"/>
-<path d="M0 302Q190 221 378 282T697 283Q838 210 1014 269T1200 243V360H0Z" fill="url(#earth)"/>
-<path d="M652 360Q762 329 812 309Q868 287 798 272Q758 260 805 244Q846 231 891 220Q842 249 878 269Q995 290 920 323Q869 344 826 360Z" fill="#c0d5c0" opacity=".9"/>
-<g fill="#224a45"><path d="M62 334l18-44 18 44zM86 341l24-59 24 59zM127 347l15-38 15 38zM1047 337l25-56 25 56zM1096 346l20-52 20 52zM1124 341l28-66 28 66z"/><path d="M0 329Q180 309 281 334T590 333L613 360H0Z"/></g>
-<!-- A curved filmstrip frames the scene; perforations are drawn, not sampled. -->
-<path d="M-38 0Q125 90 97 219Q79 292 5 378L-50 355Q24 277 34 215Q55 110-76 42Z" fill="url(#strip)" opacity=".96"/>
-<g fill="#f5ddad"><rect x="12" y="27" width="18" height="12" rx="3" transform="rotate(27 12 27)"/><rect x="46" y="62" width="18" height="12" rx="3" transform="rotate(40 46 62)"/><rect x="73" y="108" width="18" height="12" rx="3" transform="rotate(68 73 108)"/><rect x="77" y="162" width="18" height="12" rx="3" transform="rotate(87 77 162)"/><rect x="62" y="219" width="18" height="12" rx="3" transform="rotate(102 62 219)"/><rect x="36" y="270" width="18" height="12" rx="3" transform="rotate(117 36 270)"/><rect x="6" y="317" width="18" height="12" rx="3" transform="rotate(129 6 317)"/></g>
-<g font-family="Georgia,'Times New Roman',serif" text-anchor="middle" fill="#244651"><text x="575" y="119" font-size="96" font-weight="700" letter-spacing="-3">GhibliVerse</text><text x="575" y="163" font-size="31" fill="#375b5e">A little more cinema to discover.</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>GhibliVerse</title><desc>A magnifying glass frames one of eight film posters in the movie browser.</desc>
+<defs><pattern id="posters" width="240" height="126" patternUnits="userSpaceOnUse">
+<path fill="#245c67" d="M0 0h108v113H0z"/>
+<circle cx="68" cy="44" r="25" fill="#ffcf83"/>
+<path fill="#8ab790" d="M0 99L42 36l38 52 28-28v53H0z"/>
+<path fill="#649ec3" d="M120 0h108v113H120z"/>
+<path fill="#fff5df" d="M127 50q0-19 19-15 13-33 36 0 21-4 24 15z"/>
+<path fill="#295c45" d="M120 75q70 37 108-17v55H120z"/>
+</pattern></defs>
+<path fill="#e2f3ef" d="M0 0h1200v300H0z"/>
+<text x="45" y="151" font-size="90" font-family="Georgia,serif" font-weight="bold" letter-spacing="-4" fill="#184937">GhibliVerse</text>
+<text x="49" y="210" font-size="31" font-family="Arial,sans-serif" fill="#285e54">Explore Studio Ghibli films</text>
+<g transform="translate(645 31)">
+<rect width="468" height="240" fill="url(#posters)"/>
+<path d="M342 104l80 80" stroke="#142c33" stroke-width="25" stroke-linecap="round"/>
+<circle cx="294" cy="56" r="68" stroke="#142c33" stroke-width="15" fill="#fff" fill-opacity=".16"/>
+<circle cx="294" cy="56" r="58" stroke="white" stroke-width="4" fill="none"/>
 </g></svg>
